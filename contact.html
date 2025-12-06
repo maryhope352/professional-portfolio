@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Hope</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(13deg, #000, #ff69b4);
+      color: white;
+      min-height: 100vh;
+      padding-top: 80px;
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(6px);
+      padding: 15px;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: lightpink;
+      text-shadow: 0 0 10px lightgray;
+    }
+
+    .contact-box {
+      max-width: 600px;
+      margin: 100px auto;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 30px;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+      text-align: center;
+    }
+
+    .contact-box h2 {
+      color: lightpink;
+      text-shadow: 0 0 10px slategray;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: pink;
+      color: black;
+      font-weight: bold;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff69b1;
+      transform: scale(1.05);
+    }
+
+    form {
+      margin-top: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      font-size: 16px;
+    }
+
+    form button {
+      padding: 12px;
+      font-size: 18px;
+      background: lightpink;
+      color: #000;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #ff69b4;
+      transform: scale(1.05);
+    }
+    
+    footer {
+      text-align: center;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+
+  <script>
+    function sendMessage() {
+      alert("Your message has been sent!");
+      return false;
+    }
+  </script>
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="contact-box">
+    <h2>Contact Me</h2>
+
+    <section id="contact">
+      <p>You can reach me through:</p>
+      <a href="mailto:saladarmaryhope07@gmail.com" target="_blank" class="btn">Email</a>
+      <a href="https://www.facebook.com/hopekytsldar" target="_blank" class="btn">Facebook</a>
+
+    </section>
+
+    <form onsubmit="return sendMessage()">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Hope | Professional Portfolio</p>
+  </footer>
+
+</body>
+
+</html>
